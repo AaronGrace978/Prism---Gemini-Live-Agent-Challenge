@@ -1,3 +1,5 @@
+<img width="2528" height="1696" alt="Generated_image" src="https://github.com/user-attachments/assets/943fb6d8-0316-4f7b-8a9c-588c00e0e132" />
+
 # PRISM — Investigative Intelligence Platform
 
 > Real-time AI-powered investigation analysis built with **Gemini Live API** and **Google ADK**
